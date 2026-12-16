@@ -16,7 +16,6 @@ Machine Learning · Data Analysis · Statistical Inference · Numerical Methods
 |---|---|---|
 | [Conway-Game-of-Life-JavaFX](https://github.com/RaulMunozYelamos/Conway-Game-of-Life-JavaFX) | Agent-based Game of Life simulation built on our own linked lists, trees and graphs | Java, JavaFX, Gson |
 | [Zombie-Apocalypse-Concurrency](https://github.com/RaulMunozYelamos/Zombie-Apocalypse-Concurrency) | Concurrent simulation with threads, monitors and an RMI client/server | Java, JavaFX, RMI |
-| [hackaton](https://github.com/RaulMunozYelamos/hackaton) | IBM Hackathon 2026 team project | Python |
 | [PROGDECLARATIVA1](https://github.com/RaulMunozYelamos/PROGDECLARATIVA1) | Declarative programming practice | Scala |
 
 *Most university projects were built in pairs with [Adrián Arana Peña](https://github.com/AdrianArana).*
